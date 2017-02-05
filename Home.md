@@ -26,6 +26,10 @@
 新規だけでなく、私はスマホカメラしか持っておらずよいカメラがないので、写真のよくない既存情報への追加もありがたいです。  
 Wikimediaが分かる方は自身で追加いただいたのちに連絡いただいても構いませんし（プロジェクトとしての適切なカテゴリつけはこちらで行います）、位置情報付き写真を送っていただいても構いません。ただし、オープンデータ化する事が目的なので、Creative Commonsという万人が自由にデータ利用できるライセンスで、写真をWikimediaに代理投稿する事を同意いただける前提でお願いします。
 
+# Collaboration demo with Maplat
+Code 4 NaraからUrban data challenge 2016に応募中の[Maplat](https://github.com/code4nara/Maplat)と地蔵プロジェクトをコラボレーションさせたデモを作りました。
+* https://code4nara.github.io/Maplat/?appid=jizoapp&overlay=true
+
 ## License
 
 * Data: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja)
